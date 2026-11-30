@@ -1,0 +1,366 @@
+fetch_date: '2026-11-30'
+period_days: 7
+last_success_at: '2026-11-30T20:33:10.268076+00:00'
+total_fetched: 525
+relevant_count: 17
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202611232033 TO 202611302033]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-11-23T20:33:10.268076+00:00'
+  window_end: '2026-11-30T20:33:10.268076+00:00'
+  total_fetched: 525
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611232033+TO+202611302033%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f5dfa3dc2b2bdfbdf89a87427524c44970689087e74a550ada7ddf1065b8eda2
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611232033+TO+202611302033%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: b50a7821282fca9b47f46825aa16918ae90a55ce91cfcb84ec4d2d09803bc047
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611232033+TO+202611302033%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: c67ef10179f3583ee26ae8ffefa0b5a72d0946acd46b98afb69f1b0c484f19bd
+    start: 400
+    count: 125
+entries:
+- id: '2611.37923'
+  title: 'Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics
+    and geometry'
+  authors_raw:
+  - Seung-Joo Lee
+  date: '2026-11-27'
+  published: '2026-11-27T18:54:30Z'
+  updated: '2026-11-27T18:54:30Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2611.37923
+  source_version: 2611.37923v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37714'
+  title: Goresky--MacPherson duality for bow varieties of affine type A
+  authors_raw:
+  - Junzhe Lyu
+  - Richard Rimanyi
+  date: '2026-11-27'
+  published: '2026-11-27T16:34:29Z'
+  updated: '2026-11-27T16:34:29Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.37714
+  source_version: 2611.37714v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37559'
+  title: An $m$-Hessian Approach to the Strominger-Yau-Zaslow Conjecture for Degenerating
+    Calabi-Yau Manifolds
+  authors_raw:
+  - Truong Dinh Dat
+  date: '2026-11-27'
+  published: '2026-11-27T14:52:41Z'
+  updated: '2026-11-27T14:52:41Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2611.37559
+  source_version: 2611.37559v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37441'
+  title: Topological Inflation from a Modular Symmetry
+  authors_raw:
+  - Xin Wang
+  - Tsutomu T. Yanagida
+  date: '2026-11-27'
+  published: '2026-11-27T13:28:34Z'
+  updated: '2026-11-27T13:28:34Z'
+  category: hep-ph
+  source_url: https://arxiv.org/abs/2611.37441
+  source_version: 2611.37441v1
+  matched_people: []
+  candidate_people:
+  - wang-xin
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37319'
+  title: Kashiwara-Vergne relation for multiple zeta values
+  authors_raw:
+  - Hanamichi Kawamura
+  - Takumi Maesaka
+  date: '2026-11-27'
+  published: '2026-11-27T11:52:21Z'
+  updated: '2026-11-27T11:52:21Z'
+  category: math.NT
+  source_url: https://arxiv.org/abs/2611.37319
+  source_version: 2611.37319v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - kashiwara-vergne
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37260'
+  title: The monodromy manifold of the difference Painlevé equation of type $A_2^{(1)*}$
+  authors_raw:
+  - Marta Mazzocco
+  - Anna Nefedova
+  - Vladimir Rubtsov
+  date: '2026-11-27'
+  published: '2026-11-27T11:03:04Z'
+  updated: '2026-11-27T11:03:04Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.37260
+  source_version: 2611.37260v1
+  matched_people: []
+  candidate_people:
+  - mazzocco
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.37147'
+  title: Correspondence between Gravitational Virtual Structure Constants and Gravitational
+    Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces
+  authors_raw:
+  - Masao Jinzenji
+  date: '2026-11-27'
+  published: '2026-11-27T09:39:11Z'
+  updated: '2026-11-27T09:39:11Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.37147
+  source_version: 2611.37147v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36915'
+  title: Genus-one Landau-Ginzburg-Saito theory for descendant Gromov-Witten theory
+    on the projective line
+  authors_raw:
+  - Vyacheslav Lysov
+  date: '2026-11-27'
+  published: '2026-11-27T05:23:50Z'
+  updated: '2026-11-27T05:23:50Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2611.36915
+  source_version: 2611.36915v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - gromov-witten-theory
+  - landau-ginzburg
+  - topological-recursion
+  relevance_score: 9
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36806'
+  title: On the Hodge theory of fibers of complex polynomial maps
+  authors_raw:
+  - Laurentiu Maxim
+  - John Messina
+  date: '2026-11-27'
+  published: '2026-11-27T02:26:14Z'
+  updated: '2026-11-27T02:26:14Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.36806
+  source_version: 2611.36806v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - hodge-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36636'
+  title: Noncommutative differential geometry of generalized down-up algebras
+  authors_raw:
+  - Andrés Rubiano
+  - Armando Reyes
+  date: '2026-11-26'
+  published: '2026-11-26T20:44:31Z'
+  updated: '2026-11-26T20:44:31Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2611.36636
+  source_version: 2611.36636v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - differential-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36544'
+  title: Monodromy of divisors in moduli spaces of curves in positive characteristic
+  authors_raw:
+  - Ma Luo
+  - Tatsunari Watanabe
+  date: '2026-11-26'
+  published: '2026-11-26T18:42:41Z'
+  updated: '2026-11-26T18:42:41Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.36544
+  source_version: 2611.36544v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36184'
+  title: Stable envelopes as BPS defects in gauged linear sigma models
+  authors_raw:
+  - Peng Cheng
+  - Zhihao Duan
+  - Osama Khlaif
+  date: '2026-11-26'
+  published: '2026-11-26T14:44:21Z'
+  updated: '2026-11-26T14:44:21Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2611.36184
+  source_version: 2611.36184v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  - k-theory
+  - quantum-cohomology
+  - quantum-groups
+  relevance_score: 12
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.36175'
+  title: Invariance of plurigenera under the good Zariski decomposition assumption
+  authors_raw:
+  - Yi Li
+  - Sheng Rao
+  date: '2026-11-26'
+  published: '2026-11-26T14:38:44Z'
+  updated: '2026-11-26T14:38:44Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.36175
+  source_version: 2611.36175v1
+  matched_people: []
+  candidate_people:
+  - rao-sheng
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.35847'
+  title: A classical proof of positivity of Serre's intersection numbers
+  authors_raw:
+  - Eike Lau
+  date: '2026-11-26'
+  published: '2026-11-26T10:03:16Z'
+  updated: '2026-11-26T10:03:16Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.35847
+  source_version: 2611.35847v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - intersection-numbers
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.35709'
+  title: All-genus equivalence between $\mathbb{P}^1$ and resolved conifold with diagonal
+    and anti-diagonal actions via topological recursion
+  authors_raw:
+  - Dingkang Xiong
+  - Jinghao Yu
+  - Jian Zhou
+  date: '2026-11-26'
+  published: '2026-11-26T07:52:02Z'
+  updated: '2026-11-26T07:52:02Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.35709
+  source_version: 2611.35709v1
+  matched_people: []
+  candidate_people:
+  - zhou-jian
+  matched_concepts:
+  - topological-recursion
+  relevance_score: 13
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.35649'
+  title: Non-commutative crepant resolutions via higher rank vector bundles
+  authors_raw:
+  - Norihiro Hanihara
+  - Yusuke Nakajima
+  date: '2026-11-26'
+  published: '2026-11-26T07:02:05Z'
+  updated: '2026-11-26T07:02:05Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2611.35649
+  source_version: 2611.35649v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - derived-category
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
+- id: '2611.35428'
+  title: 'From Jacobi and Lie to tensor invariants: two-term complete systems and
+    Poisson geometry'
+  authors_raw:
+  - A. V. Tsiganov
+  date: '2026-11-26'
+  published: '2026-11-26T02:23:06Z'
+  updated: '2026-11-26T02:23:06Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2611.35428
+  source_version: 2611.35428v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - poisson-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-11-30T20:33:10.268076+00:00'
+  summary_zh: ''
