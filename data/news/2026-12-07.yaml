@@ -1,0 +1,351 @@
+fetch_date: '2026-12-07'
+period_days: 7
+last_success_at: '2026-12-07T21:03:44.411140+00:00'
+total_fetched: 612
+relevant_count: 16
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202611302103 TO 202612072103]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-11-30T21:03:44.411140+00:00'
+  window_end: '2026-12-07T21:03:44.411140+00:00'
+  total_fetched: 612
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611302103+TO+202612072103%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 4e7e68763ace8818d145e61d5acc16422768317ed06f70735b617f89b5159805
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611302103+TO+202612072103%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 7c8da2837247dbe280d59ee13e7e34c6a55b3192beb86266962efa6412206b51
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611302103+TO+202612072103%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 0c90ccffeaf89531351696650b545c5cffabdcdecb5dadcd1c7f03f95fa3815e
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202611302103+TO+202612072103%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: d9773b30dfed3cebf52c3bc786ba87171f820da3d157d08fd3c0a766957ff67c
+    start: 600
+    count: 12
+entries:
+- id: '2612.07961'
+  title: Tensor diagrams and Ward identities in unitary matrix models
+  authors_raw:
+  - Alexei Morozov
+  - Hasib Sifat
+  date: '2026-12-04'
+  published: '2026-12-04T18:53:32Z'
+  updated: '2026-12-04T18:53:32Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.07961
+  source_version: 2612.07961v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - virasoro-constraints
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07886'
+  title: 'Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane
+    Tilings'
+  authors_raw:
+  - Rak-Kyeong Seong
+  date: '2026-12-04'
+  published: '2026-12-04T17:55:48Z'
+  updated: '2026-12-04T17:55:48Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.07886
+  source_version: 2612.07886v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07849'
+  title: The Discriminant Surface of the Integrable Kovalevskaya-Goryachev-Chaplygin-Yehia
+    Case in Rigid Body Dynamics
+  authors_raw:
+  - Pavel E. Ryabov
+  - Stanislav S. Nikolaenko
+  date: '2026-12-04'
+  published: '2026-12-04T17:28:10Z'
+  updated: '2026-12-04T17:28:10Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2612.07849
+  source_version: 2612.07849v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-systems
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07760'
+  title: Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice
+    models
+  authors_raw:
+  - Ben Brubaker
+  - Andrew Hardt
+  - Christian Korff
+  - Simon Wood
+  date: '2026-12-04'
+  published: '2026-12-04T16:26:52Z'
+  updated: '2026-12-04T16:26:52Z'
+  category: math.CO
+  source_url: https://arxiv.org/abs/2612.07760
+  source_version: 2612.07760v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-hierarchies
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07607'
+  title: Thom-Sebastiani sums for fiber products of matrix factorizations and the
+    gluing of toric Landau-Ginzburg models
+  authors_raw:
+  - Victor Ibrahim Santos El Adji
+  date: '2026-12-04'
+  published: '2026-12-04T15:00:02Z'
+  updated: '2026-12-04T15:00:02Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.07607
+  source_version: 2612.07607v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - landau-ginzburg
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07573'
+  title: Teichmüller TQFT version of the 3D-index
+  authors_raw:
+  - Davide Saccardo
+  date: '2026-12-04'
+  published: '2026-12-04T14:42:55Z'
+  updated: '2026-12-04T14:42:55Z'
+  category: math.GT
+  source_url: https://arxiv.org/abs/2612.07573
+  source_version: 2612.07573v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - tqft
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07497'
+  title: Quantum Fields and their Relative Entropy near Noncommutative Black Hole
+    Horizons in Spherically Symmetric Spacetimes
+  authors_raw:
+  - Philipp Dorau
+  - Albert Much
+  - Rainer Verch
+  date: '2026-12-04'
+  published: '2026-12-04T13:53:39Z'
+  updated: '2026-12-04T13:53:39Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.07497
+  source_version: 2612.07497v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - noncommutative-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07496'
+  title: Quasicentral approximation properties for actions of unitary tensor categories
+  authors_raw:
+  - Sergio Girón Pacheco
+  - Kan Kitamura
+  - Robert Neagu
+  date: '2026-12-04'
+  published: '2026-12-04T13:52:11Z'
+  updated: '2026-12-04T13:52:11Z'
+  category: math.OA
+  source_url: https://arxiv.org/abs/2612.07496
+  source_version: 2612.07496v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07471'
+  title: Variations and rigidity of hyperbolic discrete conformal structures on 3-manifolds
+  authors_raw:
+  - Xu Xu
+  - Chao Zheng
+  date: '2026-12-04'
+  published: '2026-12-04T13:37:47Z'
+  updated: '2026-12-04T13:37:47Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.07471
+  source_version: 2612.07471v1
+  matched_people: []
+  candidate_people:
+  - xu-xu
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07346'
+  title: Integro-differential integrable equations for random matrices and directed
+    polymers
+  authors_raw:
+  - Thomas Bothner
+  - Mattia Cafasso
+  - Amari Jaconelli
+  - Sofia Tarricone
+  date: '2026-12-04'
+  published: '2026-12-04T11:49:38Z'
+  updated: '2026-12-04T11:49:38Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.07346
+  source_version: 2612.07346v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-systems
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07241'
+  title: 'Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models
+    and CFT-abelianisation'
+  authors_raw:
+  - Lotte Hollands
+  - Subrabalan Murugesan
+  date: '2026-12-04'
+  published: '2026-12-04T10:31:40Z'
+  updated: '2026-12-04T10:31:40Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.07241
+  source_version: 2612.07241v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - stokes-phenomenon
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.07205'
+  title: Homological actions of anti-symplectic involutions on toric del Pezzo surfaces
+  authors_raw:
+  - Joé Brendel
+  - Joontae Kim
+  - Jiyeon Moon
+  date: '2026-12-04'
+  published: '2026-12-04T10:12:07Z'
+  updated: '2026-12-04T10:12:07Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.07205
+  source_version: 2612.07205v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.06809'
+  title: Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence
+  authors_raw:
+  - Jie Sun
+  date: '2026-12-04'
+  published: '2026-12-04T03:47:51Z'
+  updated: '2026-12-04T03:47:51Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.06809
+  source_version: 2612.06809v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - isomonodromy
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.06485'
+  title: Continuum scattering from discrete networks
+  authors_raw:
+  - Sophie Gélinas
+  - Mark Van Raamsdonk
+  date: '2026-12-03'
+  published: '2026-12-03T20:01:17Z'
+  updated: '2026-12-03T20:01:17Z'
+  category: quant-ph
+  source_url: https://arxiv.org/abs/2612.06485
+  source_version: 2612.06485v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mathematical-physics
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.06443'
+  title: Wormholes as detectors in the $\mathcal{N}=2$ axiverse
+  authors_raw:
+  - Fabio Apruzzi
+  - Luca Martucci
+  date: '2026-12-03'
+  published: '2026-12-03T19:16:02Z'
+  updated: '2026-12-03T19:16:02Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.06443
+  source_version: 2612.06443v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
+- id: '2612.06389'
+  title: The singular symplectic topology of moduli spaces of pseudoholomorphic curves
+  authors_raw:
+  - Dustin Connery-Grigg
+  date: '2026-12-03'
+  published: '2026-12-03T18:47:58Z'
+  updated: '2026-12-03T18:47:58Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.06389
+  source_version: 2612.06389v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  - symplectic-topology
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-07T21:03:44.411140+00:00'
+  summary_zh: ''
