@@ -1,0 +1,303 @@
+fetch_date: '2026-12-09'
+period_days: 7
+last_success_at: '2026-12-09T22:48:34.673425+00:00'
+total_fetched: 668
+relevant_count: 14
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612022248 TO 202612092248]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-02T22:48:34.673425+00:00'
+  window_end: '2026-12-09T22:48:34.673425+00:00'
+  total_fetched: 668
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612022248+TO+202612092248%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 2be963989b19ba31a2372b1cf864e13fa772879e3c52cd293eff87989f6285f5
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612022248+TO+202612092248%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: cf3fbc9eda3fed003d8b6675599da6af0afc86fa24bbc1fae25be214ffc83060
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612022248+TO+202612092248%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 44cf1191c569c3ebdf343e08a40960e35e0275abcb906cfd6e3f7676e3a9836d
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612022248+TO+202612092248%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 75ae13bf36ec0bd87376bc55f11f3b83ca5c557efc4f5a035e2c7641eeadda65
+    start: 600
+    count: 68
+entries:
+- id: '2612.13638'
+  title: Torsion points of spectral curves, marked two-valued groups and elliptic
+    $R$-matrices
+  authors_raw:
+  - Victor M. Buchstaber
+  date: '2026-12-08'
+  published: '2026-12-08T18:25:08Z'
+  updated: '2026-12-08T18:25:08Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2612.13638
+  source_version: 2612.13638v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - frobenius-manifold
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.13293'
+  title: 'Spectral Distances in Finite-Dimensional Spectral Triples: Unitary Invariance,
+    Contractivity, and Optimal Elements'
+  authors_raw:
+  - Bing-Sheng Lin
+  - Ji-Hong Wang
+  date: '2026-12-08'
+  published: '2026-12-08T14:40:17Z'
+  updated: '2026-12-08T14:40:17Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.13293
+  source_version: 2612.13293v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - noncommutative-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.13279'
+  title: Complete Ricci-flat Kähler metrics with prescribed asymptotic cones
+  authors_raw:
+  - Junbang Liu
+  date: '2026-12-08'
+  published: '2026-12-08T14:32:40Z'
+  updated: '2026-12-08T14:32:40Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.13279
+  source_version: 2612.13279v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.13084'
+  title: On the SYZ Mirror of a Compact Calabi-Yau Threefold
+  authors_raw:
+  - Mohamed Elmi
+  date: '2026-12-08'
+  published: '2026-12-08T12:37:05Z'
+  updated: '2026-12-08T12:37:05Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.13084
+  source_version: 2612.13084v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.12971'
+  title: Infinitely many components of moduli spaces of positively curved metrics
+    on homotopy spheres
+  authors_raw:
+  - Fuquan Fang
+  - Kefeng Liu
+  - Liangdi Zhang
+  date: '2026-12-08'
+  published: '2026-12-08T11:27:38Z'
+  updated: '2026-12-08T11:27:38Z'
+  category: math.GT
+  source_url: https://arxiv.org/abs/2612.12971
+  source_version: 2612.12971v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.12480'
+  title: A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory
+  authors_raw:
+  - Yuri Chervonyi
+  - Fabian Ruehle
+  date: '2026-12-08'
+  published: '2026-12-08T05:04:35Z'
+  updated: '2026-12-08T05:04:35Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.12480
+  source_version: 2612.12480v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.12309'
+  title: The ADHM construction as an equivalence of derived categories
+  authors_raw:
+  - Søren Gammelgaard
+  date: '2026-12-08'
+  published: '2026-12-08T01:42:11Z'
+  updated: '2026-12-08T01:42:11Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.12309
+  source_version: 2612.12309v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-categories
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.12265'
+  title: G-cellular motivic spaces
+  authors_raw:
+  - Joshua Ham
+  - Mircea Voineagu
+  date: '2026-12-08'
+  published: '2026-12-08T00:52:11Z'
+  updated: '2026-12-08T00:52:11Z'
+  category: math.KT
+  source_url: https://arxiv.org/abs/2612.12265
+  source_version: 2612.12265v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - k-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.13019'
+  title: Circle exchange for stable pairs on balanced local curves
+  authors_raw:
+  - Bernd Johannes Wuebben
+  date: '2026-12-07'
+  published: '2026-12-07T01:42:04Z'
+  updated: '2026-12-07T01:42:04Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.13019
+  source_version: 2612.13019v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.13018'
+  title: Fan symmetries and exceptional collections on toric Fano varieties
+  authors_raw:
+  - Bernd Johannes Wuebben
+  date: '2026-12-07'
+  published: '2026-12-07T01:08:03Z'
+  updated: '2026-12-07T01:08:03Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.13018
+  source_version: 2612.13018v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-cohomology
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.12123'
+  title: K3 surfaces of BHK type with purely nonsymplectic automorphisms
+  authors_raw:
+  - Kyle Markham
+  - Joseph E. Marrow
+  - Nathan Priddis
+  date: '2026-12-07'
+  published: '2026-12-07T21:43:22Z'
+  updated: '2026-12-07T21:43:22Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.12123
+  source_version: 2612.12123v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.11975'
+  title: Entanglement evolution from bosonic crosscap states
+  authors_raw:
+  - Konstantinos Chalas
+  - Pasquale Calabrese
+  - Spyros Sotiriadis
+  date: '2026-12-07'
+  published: '2026-12-07T19:30:04Z'
+  updated: '2026-12-07T19:30:04Z'
+  category: cond-mat.stat-mech
+  source_url: https://arxiv.org/abs/2612.11975
+  source_version: 2612.11975v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-systems
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.11963'
+  title: Berry Geometry and Infrared Dynamics of QCD
+  authors_raw:
+  - J. Gamboa
+  date: '2026-12-07'
+  published: '2026-12-07T19:20:36Z'
+  updated: '2026-12-07T19:20:36Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.11963
+  source_version: 2612.11963v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - landau-ginzburg
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
+- id: '2612.11902'
+  title: A polynomial method for solving the Bethe Ansatz equations
+  authors_raw:
+  - Ali Eghrari
+  - Marco Fazzi
+  - Kuba Krawczyk
+  date: '2026-12-07'
+  published: '2026-12-07T19:00:04Z'
+  updated: '2026-12-07T19:00:04Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.11902
+  source_version: 2612.11902v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-09T22:48:34.673425+00:00'
+  summary_zh: ''
