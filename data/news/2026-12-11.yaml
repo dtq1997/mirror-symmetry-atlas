@@ -1,0 +1,216 @@
+fetch_date: '2026-12-11'
+period_days: 7
+last_success_at: '2026-12-11T00:46:23.919324+00:00'
+total_fetched: 656
+relevant_count: 9
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612040046 TO 202612110046]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-04T00:46:23.919324+00:00'
+  window_end: '2026-12-11T00:46:23.919324+00:00'
+  total_fetched: 656
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612040046+TO+202612110046%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: b67fa240ef7b9a7adafa76a548e904803b96d129f469630847aebd332ba24b5a
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612040046+TO+202612110046%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 43c1d936fc4eb4c0cfb16886ca1358b87b195efee8f076236b77ac30d7595ad0
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612040046+TO+202612110046%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: ace687a9c4971e4a40d6f45ae9eeab667ece2b88cefa8bee9bf3ce456b8e073a
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612040046+TO+202612110046%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f455c5f671cad72e5cbd8b5eafa188158e5cb26c06e0287e350f7c687675d1d2
+    start: 600
+    count: 56
+entries:
+- id: '2612.15374'
+  title: Quantum cohomology of quiver Schubert varieties
+  authors_raw:
+  - Linda Chen
+  - Elana Kalashnikov
+  date: '2026-12-09'
+  published: '2026-12-09T17:49:08Z'
+  updated: '2026-12-09T17:49:08Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.15374
+  source_version: 2612.15374v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-cohomology
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.15120'
+  title: Brody hyperbolicity and genus-zero isoperimetric inequalities
+  authors_raw:
+  - Qunhuan Liu
+  - Yizhe Yang
+  - Zhanpeng You
+  date: '2026-12-09'
+  published: '2026-12-09T15:10:20Z'
+  updated: '2026-12-09T15:10:20Z'
+  category: math.CV
+  source_url: https://arxiv.org/abs/2612.15120
+  source_version: 2612.15120v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - complex-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.15096'
+  title: 9$\frac{1}{2}$ Lectures in Atom Theory
+  authors_raw:
+  - Leonardo Cavenaghi
+  - Ludmil Katzarkov
+  - Maxim Kontsevich
+  date: '2026-12-09'
+  published: '2026-12-09T14:53:24Z'
+  updated: '2026-12-09T14:53:24Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.15096
+  source_version: 2612.15096v1
+  matched_people: []
+  candidate_people:
+  - kontsevich
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.15074'
+  title: Equivariant TMF-Hochschild Homology
+  authors_raw:
+  - Christian Forero-Pulido
+  - Paolo Tomasini
+  date: '2026-12-09'
+  published: '2026-12-09T14:38:19Z'
+  updated: '2026-12-09T14:38:19Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.15074
+  source_version: 2612.15074v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - elliptic-cohomology
+  - k-theory
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.14163'
+  title: The moduli space of admissible $A_r$-stable curves
+  authors_raw:
+  - Davide Gori
+  - Ludvig Modin
+  - Michele Pernice
+  date: '2026-12-09'
+  published: '2026-12-09T01:42:00Z'
+  updated: '2026-12-09T01:42:00Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.14163
+  source_version: 2612.14163v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.14135'
+  title: Integrable Systems, the Geometry of Bethe Equations, and the Superconformal
+    Index
+  authors_raw:
+  - Mario De Marco
+  - Michele Graffeo
+  - Andrea Zanetti
+  date: '2026-12-09'
+  published: '2026-12-09T00:57:00Z'
+  updated: '2026-12-09T00:57:00Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.14135
+  source_version: 2612.14135v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-systems
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.14024'
+  title: The Hitchin fibration for twisted Higgs bundles over the projective line
+  authors_raw:
+  - Steven Rayan
+  date: '2026-12-08'
+  published: '2026-12-08T21:58:12Z'
+  updated: '2026-12-08T21:58:12Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.14024
+  source_version: 2612.14024v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  - number-theory
+  - topological-recursion
+  relevance_score: 9
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.13910'
+  title: Large mass $G_2$ and Calabi-Yau monopoles near a smooth calibrated submanifold
+  authors_raw:
+  - Yang Li
+  date: '2026-12-08'
+  published: '2026-12-08T19:38:14Z'
+  updated: '2026-12-08T19:38:14Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.13910
+  source_version: 2612.13910v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
+- id: '2612.13855'
+  title: Bounds on the Asymptotic Growth of Field Spaces
+  authors_raw:
+  - Naomi Gendler
+  - Damian van de Heisteeg
+  - David H. Wu
+  date: '2026-12-08'
+  published: '2026-12-08T19:01:07Z'
+  updated: '2026-12-08T19:01:07Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.13855
+  source_version: 2612.13855v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - moduli-spaces
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-11T00:46:23.919324+00:00'
+  summary_zh: ''
