@@ -1,11 +1,11 @@
 fetch_date: '2026-12-12'
 period_days: 7
-last_success_at: '2026-12-12T00:53:03.467350+00:00'
-total_fetched: 707
+last_success_at: '2026-12-12T23:25:39.953300+00:00'
+total_fetched: 658
 relevant_count: 6
 fetch_evidence:
   query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
-    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612050053 TO 202612120053]
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612052325 TO 202612122325]
   categories:
   - math-ph
   - math.AG
@@ -14,26 +14,26 @@ fetch_evidence:
   - math.DG
   - math.SG
   - nlin.SI
-  window_start: '2026-12-05T00:53:03.467350+00:00'
-  window_end: '2026-12-12T00:53:03.467350+00:00'
-  total_fetched: 707
+  window_start: '2026-12-05T23:25:39.953300+00:00'
+  window_end: '2026-12-12T23:25:39.953300+00:00'
+  total_fetched: 658
   pages:
-  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612050053+TO+202612120053%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
-    sha256: 3b4043d228c1a05f14631cbdef568601cc71689869a178c4384a097617c21d05
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612052325+TO+202612122325%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: fb4d48f8224f1fc3d1cdde98082755cdad097624416d0202e1250e0aa366285a
     start: 0
     count: 200
-  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612050053+TO+202612120053%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
-    sha256: d1db91b13fdbfab82d3e182693bbe3caea63738547f0e8dc70575bdab68bc53d
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612052325+TO+202612122325%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: a21054dba253193664ea938a051a47c00998847104e9e46cb6056ff7a03b2b50
     start: 200
     count: 200
-  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612050053+TO+202612120053%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
-    sha256: 684cf6c9cba0db6541953f5fc7c538fdc7d0f2e9c8db0db0d75ae3c7f8259f12
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612052325+TO+202612122325%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: dedf0811522f3377098feadcff7556064caeb72e4363a4fb2157c3b33db63fc2
     start: 400
     count: 200
-  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612050053+TO+202612120053%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
-    sha256: 483f1662d3bc63ffba43f616f8ee37667cb63268e9c0ffc1312755372c4de2f5
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612052325+TO+202612122325%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: cc36705ab37b1392c52702b7dd8d6ae401d559986016cf07a039b348caf7ca6d
     start: 600
-    count: 107
+    count: 58
 entries:
 - id: '2612.17279'
   title: Nonvarying and varying strata of Abelian differentials
@@ -51,7 +51,7 @@ entries:
   - singularity-theory
   relevance_score: 3
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
 - id: '2612.16767'
   title: Quantum and $\imath$quantum dualities for metaplectic Gelfand--Graev spaces
@@ -69,7 +69,7 @@ entries:
   - quantum-groups
   relevance_score: 3
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
 - id: '2612.16761'
   title: Cusp formation and Tian-Yau bubbles for Cheng-Yau metrics
@@ -89,7 +89,7 @@ entries:
   - calabi-yau
   relevance_score: 3
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
 - id: '2612.16486'
   title: Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories
@@ -109,7 +109,7 @@ entries:
   - mirror-symmetry
   relevance_score: 9
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
 - id: '2612.16413'
   title: Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms
@@ -129,7 +129,7 @@ entries:
   - intersection-numbers
   relevance_score: 13
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
 - id: '2612.16352'
   title: On the strong irreducibility of positive representations
@@ -148,5 +148,5 @@ entries:
   - cluster-algebra
   relevance_score: 3
   review_status: metadata-only
-  retrieved_at: '2026-12-12T00:53:03.467350+00:00'
+  retrieved_at: '2026-12-12T23:25:39.953300+00:00'
   summary_zh: ''
