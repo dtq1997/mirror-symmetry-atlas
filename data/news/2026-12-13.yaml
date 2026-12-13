@@ -1,0 +1,33 @@
+fetch_date: '2026-12-13'
+period_days: 7
+last_success_at: '2026-12-13T23:15:26.027592+00:00'
+total_fetched: 583
+relevant_count: 0
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612062315 TO 202612132315]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-06T23:15:26.027592+00:00'
+  window_end: '2026-12-13T23:15:26.027592+00:00'
+  total_fetched: 583
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612062315+TO+202612132315%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 7ae9b1834ee613896ce6880821bb906eabc49d5aaed0813fd02d73d2510c79da
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612062315+TO+202612132315%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: e07260c38697dec621327874b315b17d0d1f3c1541b2e1d8e04c11e8af801f22
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612062315+TO+202612132315%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 3de70203ec1a33453c051e027daf52cffd783cfc1d0b0ec1cb0a6c49254f14fc
+    start: 400
+    count: 183
+entries: []
