@@ -1,0 +1,321 @@
+fetch_date: '2026-12-18'
+period_days: 7
+last_success_at: '2026-12-18T14:28:03.170159+00:00'
+total_fetched: 1062
+relevant_count: 14
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612111428 TO 202612181428]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-11T14:28:03.170159+00:00'
+  window_end: '2026-12-18T14:28:03.170159+00:00'
+  total_fetched: 1062
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 7bad44ac4dc7dc4b6be02f142e18ce90633a062e180b4948053080f961b3cbbc
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 7efbc95f7f77fc9b4d4779553afc6d998860c1d9b288181d512fd41752b67c30
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 87a89477668806cad545a309bb523cd49fd22ed671983da5283eee4e25ebe518
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 0c7eb706bbcff7243fb22c9dd0b785a647d518bc76665b89da22fddddbefbe04
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f1729df1b92fce37ebb05cd9cf4bfc9f09720acd481df9cfd7239c1c760872e2
+    start: 800
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612111428+TO+202612181428%5D&start=1000&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: a20330961706a075d9bf8a76e75074841e857862aa585c1b352e5e42bca46fee
+    start: 1000
+    count: 62
+entries:
+- id: '2612.29349'
+  title: 'Algorithmic mirror dualization through bad theories: symplectic theories
+    and antisymmetric matter'
+  authors_raw:
+  - Riccardo Comi
+  - Sebastiano Garavaglia
+  date: '2026-12-17'
+  published: '2026-12-17T18:37:46Z'
+  updated: '2026-12-17T18:37:46Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.29349
+  source_version: 2612.29349v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28997'
+  title: Exceptional Lie groups and the double soul conjecture
+  authors_raw:
+  - Jian Ge
+  - Chao Qian
+  - Zizhou Tang
+  date: '2026-12-17'
+  published: '2026-12-17T15:56:58Z'
+  updated: '2026-12-17T15:56:58Z'
+  category: math.GT
+  source_url: https://arxiv.org/abs/2612.28997
+  source_version: 2612.28997v1
+  matched_people: []
+  candidate_people:
+  - chao-qian
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28939'
+  title: A counterexample to the Klingenberg--Sakai conjecture
+  authors_raw:
+  - Jian Ge
+  - Zuohai Jiang
+  - Chao Qian
+  - Wilderich Tuschmann
+  date: '2026-12-17'
+  published: '2026-12-17T15:33:47Z'
+  updated: '2026-12-17T15:33:47Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.28939
+  source_version: 2612.28939v1
+  matched_people: []
+  candidate_people:
+  - chao-qian
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28890'
+  title: Involutions on Felder's filtration of the Kashiwara-Vergne Lie algebra
+  authors_raw:
+  - Kota Baba
+  date: '2026-12-17'
+  published: '2026-12-17T15:13:20Z'
+  updated: '2026-12-17T15:13:20Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.28890
+  source_version: 2612.28890v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - kashiwara-vergne
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28636'
+  title: 'Elliptic GKLO homomorphism: unshifted case'
+  authors_raw:
+  - Artem Kalmykov
+  date: '2026-12-17'
+  published: '2026-12-17T13:18:35Z'
+  updated: '2026-12-17T13:18:35Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.28636
+  source_version: 2612.28636v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28552'
+  title: On Stachura's cocycle
+  authors_raw:
+  - Arthur Massar
+  date: '2026-12-17'
+  published: '2026-12-17T12:37:46Z'
+  updated: '2026-12-17T12:37:46Z'
+  category: math.OA
+  source_url: https://arxiv.org/abs/2612.28552
+  source_version: 2612.28552v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28449'
+  title: Homotopy algebras, double copy and generalised dualities in supergravity
+  authors_raw:
+  - Giuseppe Casale
+  date: '2026-12-17'
+  published: '2026-12-17T11:50:30Z'
+  updated: '2026-12-17T11:50:30Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.28449
+  source_version: 2612.28449v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - homotopy-algebra
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28272'
+  title: 'Temporally modulated nonlinear waves of the generalized massive Thirring
+    model: A complete classification and global'
+  authors_raw:
+  - Xiyang Xie
+  - Si Li
+  - Lei Liu
+  date: '2026-12-17'
+  published: '2026-12-17T09:42:41Z'
+  updated: '2026-12-17T09:42:41Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2612.28272
+  source_version: 2612.28272v1
+  matched_people: []
+  candidate_people:
+  - si-li
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28255'
+  title: 'Open higher genera of rational Hurwitz-Frobenius manifold I: construction'
+  authors_raw:
+  - Alexey Basalaev
+  - Danila Litvinov
+  date: '2026-12-17'
+  published: '2026-12-17T09:30:26Z'
+  updated: '2026-12-17T09:30:26Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.28255
+  source_version: 2612.28255v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - frobenius-manifold
+  - frobenius-manifolds
+  - topological-recursion
+  relevance_score: 9
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28094'
+  title: Bi-Lipschitz heat coordinates and $L^1$-curvature estimates for Ricci flows
+  authors_raw:
+  - Yu Li
+  date: '2026-12-17'
+  published: '2026-12-17T07:30:41Z'
+  updated: '2026-12-17T07:30:41Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.28094
+  source_version: 2612.28094v1
+  matched_people: []
+  candidate_people:
+  - li-yu
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28036'
+  title: Calabi-Yau dimension and Hochschild traces
+  authors_raw:
+  - Christopher Brav
+  - Yuan Gao
+  - Zhengfang Wang
+  date: '2026-12-17'
+  published: '2026-12-17T06:48:01Z'
+  updated: '2026-12-17T06:48:01Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.28036
+  source_version: 2612.28036v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.28860'
+  title: Divergence of the Witten-Kontsevich generating series via the DVV equation
+  authors_raw:
+  - Andrei Dmitrenko
+  date: '2026-12-16'
+  published: '2026-12-16T14:28:19Z'
+  updated: '2026-12-16T14:28:19Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.28860
+  source_version: 2612.28860v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - intersection-numbers
+  - moduli-spaces
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.27347'
+  title: 'Quantum Deformation of Feynman Integrals: The One-Dimensional Case'
+  authors_raw:
+  - Gwenaël Ferrando
+  - Florian Loebbert
+  - Yubing Wang
+  date: '2026-12-16'
+  published: '2026-12-16T19:00:01Z'
+  updated: '2026-12-16T19:00:01Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.27347
+  source_version: 2612.27347v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - integrable-systems
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
+- id: '2612.27066'
+  title: Almost flat manifolds bound
+  authors_raw:
+  - Fei Han
+  - Ruizhi Huang
+  - Kefeng Liu
+  - Chao Qian
+  - Zizhou Tang
+  - Xueyuan Wan
+  date: '2026-12-16'
+  published: '2026-12-16T17:54:28Z'
+  updated: '2026-12-17T14:25:24Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.27066
+  source_version: 2612.27066v2
+  matched_people: []
+  candidate_people:
+  - chao-qian
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-18T14:28:03.170159+00:00'
+  summary_zh: ''
