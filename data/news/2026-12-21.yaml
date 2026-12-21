@@ -1,0 +1,312 @@
+fetch_date: '2026-12-21'
+period_days: 7
+last_success_at: '2026-12-21T17:18:50.387117+00:00'
+total_fetched: 820
+relevant_count: 14
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612141718 TO 202612211718]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-14T17:18:50.387117+00:00'
+  window_end: '2026-12-21T17:18:50.387117+00:00'
+  total_fetched: 820
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612141718+TO+202612211718%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 0bcd06172e9e63945d274f54f0bb054238673e2da8b23b474759279ad2d1b85d
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612141718+TO+202612211718%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 6751b2f1c727c5e025af1ad8ba24a676f841d2c8da528eb300de2fe52c325fdb
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612141718+TO+202612211718%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 95a405bbedb275fd2e89eaf3c4c89d301150a0d5717d09aa12ea319f44a9f064
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612141718+TO+202612211718%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 4530e0c7270061c288ab9fd3d83b4d7cc0b0092df0a8a1431f4b1aef3c90aa50
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612141718+TO+202612211718%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 402c510d9832ff2cfc8772831dc89cd177db8673c9fd2e906b5aa2e24396e647
+    start: 800
+    count: 20
+entries:
+- id: '2612.31323'
+  title: Rationality of Verra fourfolds via Fano fourfolds of type K3-29
+  authors_raw:
+  - Augustinas Jacovskis
+  - Reinder Meinsma
+  - Riccardo Moschetti
+  date: '2026-12-18'
+  published: '2026-12-18T18:46:47Z'
+  updated: '2026-12-18T18:46:47Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.31323
+  source_version: 2612.31323v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-category
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.31302'
+  title: The Mori cones of the minimal models of the Schoen threefolds
+  authors_raw:
+  - Cécile Gachet
+  - Long Wang
+  date: '2026-12-18'
+  published: '2026-12-18T18:36:45Z'
+  updated: '2026-12-18T18:36:45Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.31302
+  source_version: 2612.31302v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.31261'
+  title: Mirrors of Reid's pagodas from five-brane webs with seven-branes
+  authors_raw:
+  - Andrés Collinucci
+  date: '2026-12-18'
+  published: '2026-12-18T18:15:42Z'
+  updated: '2026-12-18T18:15:42Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.31261
+  source_version: 2612.31261v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.31213'
+  title: Conifold Cartography and Monodromy Staircases in the Flux Landscape
+  authors_raw:
+  - Andreas Schachner
+  date: '2026-12-18'
+  published: '2026-12-18T17:41:34Z'
+  updated: '2026-12-18T17:41:34Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.31213
+  source_version: 2612.31213v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.31087'
+  title: On some non-basic moduli spaces of $p$-adic Shtukas
+  authors_raw:
+  - Junwei Wu
+  date: '2026-12-18'
+  published: '2026-12-18T16:22:47Z'
+  updated: '2026-12-18T16:22:47Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.31087
+  source_version: 2612.31087v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.30912'
+  title: Homological mirror symmetry for theta divisors
+  authors_raw:
+  - Haniya Azam
+  - Catherine Cannizzo
+  - Heather Lee
+  - Chiu-Chu Melissa Liu
+  date: '2026-12-18'
+  published: '2026-12-18T14:58:52Z'
+  updated: '2026-12-18T14:58:52Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.30912
+  source_version: 2612.30912v1
+  matched_people: []
+  candidate_people:
+  - liu-melissa
+  matched_concepts:
+  - calabi-yau
+  - homological-mirror-symmetry
+  - mirror-symmetry
+  relevance_score: 19
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.30424'
+  title: This Week's Finds in Mathematical Physics (151-200)
+  authors_raw:
+  - John C. Baez
+  date: '2026-12-18'
+  published: '2026-12-18T10:04:13Z'
+  updated: '2026-12-18T10:04:13Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.30424
+  source_version: 2612.30424v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mathematical-physics
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.30323'
+  title: On the limiting behavior of categorical enumerative invariants
+  authors_raw:
+  - Andrei Caldararu
+  - Bohan Fang
+  - Junwu Tu
+  date: '2026-12-18'
+  published: '2026-12-18T08:56:20Z'
+  updated: '2026-12-18T08:56:20Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.30323
+  source_version: 2612.30323v1
+  matched_people: []
+  candidate_people:
+  - fang-bohan
+  - tu-junwu
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 13
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.30307'
+  title: Honeycomb-type noncompact Calabi--Yau threefolds
+  authors_raw:
+  - Tengfei Ma
+  date: '2026-12-18'
+  published: '2026-12-18T08:44:26Z'
+  updated: '2026-12-18T08:44:26Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.30307
+  source_version: 2612.30307v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.30019'
+  title: Adelic sigma models and $L$-functions
+  authors_raw:
+  - Sean A. Hartnoll
+  - Ming Yang
+  date: '2026-12-18'
+  published: '2026-12-18T04:26:15Z'
+  updated: '2026-12-18T04:26:15Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.30019
+  source_version: 2612.30019v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - number-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.29872'
+  title: On the classification of topological toric surfaces and almost complex structures
+  authors_raw:
+  - Amin Gholampour
+  - Zengrui Han
+  - Tristan Hübsch
+  date: '2026-12-18'
+  published: '2026-12-18T01:55:42Z'
+  updated: '2026-12-18T01:55:42Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.29872
+  source_version: 2612.29872v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.29635'
+  title: Differentiation and van Est Theory of Simplicial Manifolds
+  authors_raw:
+  - Florian Dorsch
+  date: '2026-12-17'
+  published: '2026-12-17T20:29:47Z'
+  updated: '2026-12-17T20:29:47Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.29635
+  source_version: 2612.29635v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - lie-algebroid
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.29618'
+  title: Stokes diagrams from Legendrians
+  authors_raw:
+  - Kaveh Sayeh
+  date: '2026-12-17'
+  published: '2026-12-17T20:16:04Z'
+  updated: '2026-12-17T20:16:04Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.29618
+  source_version: 2612.29618v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - microlocal-sheaf
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
+- id: '2612.29506'
+  title: Codimension-one defects from Abelian condensation in 3+1D $\mathbb Z_2$ gauge
+    theory
+  authors_raw:
+  - Dan Sehayek
+  - Yabo Li
+  - Nathanan Tantivasadakarn
+  date: '2026-12-17'
+  published: '2026-12-17T19:00:02Z'
+  updated: '2026-12-17T19:00:02Z'
+  category: cond-mat.str-el
+  source_url: https://arxiv.org/abs/2612.29506
+  source_version: 2612.29506v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - tqft
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-21T17:18:50.387117+00:00'
+  summary_zh: ''
