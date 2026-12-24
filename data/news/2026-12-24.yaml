@@ -1,0 +1,450 @@
+fetch_date: '2026-12-24'
+period_days: 7
+last_success_at: '2026-12-24T15:09:35.460807+00:00'
+total_fetched: 1053
+relevant_count: 20
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612171509 TO 202612241509]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-17T15:09:35.460807+00:00'
+  window_end: '2026-12-24T15:09:35.460807+00:00'
+  total_fetched: 1053
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 4366c5315680d37d95f1d3617a24c832139d750f12b4b5173e2cdbb5ddccb916
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: bf1199c58b49e55e88da0865c86082e5caa2cb676fba216e395af08108ff154d
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 529a70fc29c656751521f485f72b337c8c6aac88409ff0a33ec8679672c7380a
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 11461ce823d68792dd1d1bf4594291d171db59f1dfa47deb7ce1b8c1c79ca9df
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 5df5ee496314a832df5a30a915c0f66f8f22fece5fad8c0e0fd162c99cb3566e
+    start: 800
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612171509+TO+202612241509%5D&start=1000&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 6ad9be9f1ede108a7b6a552913c8860d98ba0ca94f316ead20d7c7cca7d74c13
+    start: 1000
+    count: 53
+entries:
+- id: '2612.39686'
+  title: Singularities of Cohomogeneity-One Lagrangian Mean Curvature Flow
+  authors_raw:
+  - Ben Lambert
+  - Albert Wood
+  date: '2026-12-23'
+  published: '2026-12-23T18:29:38Z'
+  updated: '2026-12-23T18:29:38Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.39686
+  source_version: 2612.39686v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39657'
+  title: Gauss-Manin connection and higher local fields
+  authors_raw:
+  - Sergey Gorchinskiy
+  - Victor Przyjalkowski
+  date: '2026-12-23'
+  published: '2026-12-23T18:15:30Z'
+  updated: '2026-12-23T18:15:30Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.39657
+  source_version: 2612.39657v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39573'
+  title: 'Bouchard--Eynard topological recursion: x-y duality and integrability'
+  authors_raw:
+  - N. K. Chidambaram
+  - A. Hock
+  date: '2026-12-23'
+  published: '2026-12-23T17:31:40Z'
+  updated: '2026-12-23T17:31:40Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.39573
+  source_version: 2612.39573v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - tau-function
+  - topological-recursion
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39564'
+  title: A Donaldson--Uhlenbeck--Yau correspondence for objects of the derived category
+  authors_raw:
+  - Jacob Kryczka
+  - Artan Sheshmani
+  - Shing-Tung Yau
+  date: '2026-12-23'
+  published: '2026-12-23T17:26:19Z'
+  updated: '2026-12-23T17:26:19Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.39564
+  source_version: 2612.39564v1
+  matched_people: []
+  candidate_people:
+  - yau-shingtung
+  matched_concepts:
+  - derived-category
+  relevance_score: 13
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39546'
+  title: Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and
+    non-invertible Kramers--Wannier defects in $(2+1)$d
+  authors_raw:
+  - Jing-Hao Jin
+  - Jin Chen
+  - Qiang Jia
+  date: '2026-12-23'
+  published: '2026-12-23T17:18:49Z'
+  updated: '2026-12-23T17:18:49Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.39546
+  source_version: 2612.39546v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - topological-field-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39447'
+  title: $(α')^4$ couplings from one loop in eleven dimensions
+  authors_raw:
+  - James Liu
+  - Ruben Minasian
+  - Raffaele Savelli
+  - Andreas Schachner
+  date: '2026-12-23'
+  published: '2026-12-23T16:20:56Z'
+  updated: '2026-12-23T16:20:56Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.39447
+  source_version: 2612.39447v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39422'
+  title: Topological duality defect indices and modular units
+  authors_raw:
+  - Kazunobu Maruyoshi
+  date: '2026-12-23'
+  published: '2026-12-23T16:10:00Z'
+  updated: '2026-12-23T16:10:00Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.39422
+  source_version: 2612.39422v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39228'
+  title: 'Type II on $\mathbb{C}^4/Γ$: K-theory, Symmetries, and Strings'
+  authors_raw:
+  - Mirjam Cvetič
+  - Max Hübner
+  - Jiahua Tian
+  - Yi-Nan Wang
+  - Hao N. Zhang
+  date: '2026-12-23'
+  published: '2026-12-23T14:43:49Z'
+  updated: '2026-12-23T14:43:49Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.39228
+  source_version: 2612.39228v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - k-theory
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.39149'
+  title: The Baum-Bott rationality conjecture in codimension one
+  authors_raw:
+  - Maurício Corrêa
+  - José Seade
+  date: '2026-12-23'
+  published: '2026-12-23T14:01:57Z'
+  updated: '2026-12-23T14:01:57Z'
+  category: math.CV
+  source_url: https://arxiv.org/abs/2612.39149
+  source_version: 2612.39149v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - intersection-numbers
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38736'
+  title: Quantum cluster algebras via Hall algebras associated to weighted projective
+    lines
+  authors_raw:
+  - Changjian Fu
+  - Haicheng Zhang
+  date: '2026-12-23'
+  published: '2026-12-23T09:53:08Z'
+  updated: '2026-12-23T09:53:08Z'
+  category: math.RT
+  source_url: https://arxiv.org/abs/2612.38736
+  source_version: 2612.38736v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - cluster-algebra
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38690'
+  title: All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds
+  authors_raw:
+  - Shuai Guo
+  - Felix Janda
+  - Yongbin Ruan
+  date: '2026-12-23'
+  published: '2026-12-23T09:26:22Z'
+  updated: '2026-12-23T09:26:22Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.38690
+  source_version: 2612.38690v1
+  matched_people: []
+  candidate_people:
+  - guo-shuai
+  - ruan-yongbin
+  matched_concepts:
+  - calabi-yau
+  - landau-ginzburg
+  relevance_score: 16
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38616'
+  title: 'Macroscopic fluctuation theory of local time in lattice gases: universal
+    relations and a new case of exact integrability'
+  authors_raw:
+  - Baruch Meerson
+  - Naftali R. Smith
+  date: '2026-12-23'
+  published: '2026-12-23T08:54:58Z'
+  updated: '2026-12-23T08:54:58Z'
+  category: cond-mat.stat-mech
+  source_url: https://arxiv.org/abs/2612.38616
+  source_version: 2612.38616v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38413'
+  title: Entropies and Noncommutative Poisson boundaries of discrete quantum groups
+  authors_raw:
+  - Benjamin Anderson-Sackaney
+  - Beomrae Jang
+  date: '2026-12-23'
+  published: '2026-12-23T06:20:16Z'
+  updated: '2026-12-23T06:20:16Z'
+  category: math.OA
+  source_url: https://arxiv.org/abs/2612.38413
+  source_version: 2612.38413v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38381'
+  title: Quantum Error Correction in Quiver Gauge Theories
+  authors_raw:
+  - Mark Raugas
+  date: '2026-12-23'
+  published: '2026-12-23T05:39:55Z'
+  updated: '2026-12-23T05:39:55Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.38381
+  source_version: 2612.38381v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38185'
+  title: 'A Unified Approach to Asymptotics Beyond All Orders: I. Renormalizing the
+    Rainbow'
+  authors_raw:
+  - Minhui Zhu
+  - Nigel Goldenfeld
+  date: '2026-12-23'
+  published: '2026-12-23T02:31:37Z'
+  updated: '2026-12-23T02:31:37Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.38185
+  source_version: 2612.38185v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - stokes-phenomenon
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.38119'
+  title: Graded Quantum Cohomology and Lagrangian Branes
+  authors_raw:
+  - Andrea Piccirilli
+  date: '2026-12-23'
+  published: '2026-12-23T01:08:08Z'
+  updated: '2026-12-23T01:08:08Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.38119
+  source_version: 2612.38119v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - fukaya-category
+  - homological-mirror-symmetry
+  - mirror-symmetry
+  - quantum-cohomology
+  relevance_score: 12
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.37950'
+  title: Introduction to Differential Geometry of Spherical Coamoebas
+  authors_raw:
+  - Velichka Milousheva
+  - Mikhail Shkolnikov
+  date: '2026-12-22'
+  published: '2026-12-22T21:28:59Z'
+  updated: '2026-12-22T21:28:59Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.37950
+  source_version: 2612.37950v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - differential-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.37801'
+  title: Symmetry-protected multipartite entanglement detects SPTs
+  authors_raw:
+  - Michele Del Zotto
+  - Abhijit Gadde
+  - Pavel Putrov
+  - Rajath Radhakrishnan
+  date: '2026-12-22'
+  published: '2026-12-22T19:00:57Z'
+  updated: '2026-12-22T19:00:57Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.37801
+  source_version: 2612.37801v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - tqft
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.37794'
+  title: Elliptic genera of class F and refined TQFTs
+  authors_raw:
+  - Shehab Hossam Fadda
+  - Matteo Sacchi
+  date: '2026-12-22'
+  published: '2026-12-22T19:00:05Z'
+  updated: '2026-12-22T19:00:05Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.37794
+  source_version: 2612.37794v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  - tqft
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
+- id: '2612.37791'
+  title: 'Integrability Does Not Melt: Conformal Blocks at Finite Temperature and
+    Beyond'
+  authors_raw:
+  - Ilija Burić
+  - Francesco Mangialardi
+  - Francesco Russo
+  - Volker Schomerus
+  date: '2026-12-22'
+  published: '2026-12-22T19:00:03Z'
+  updated: '2026-12-22T19:00:03Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.37791
+  source_version: 2612.37791v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-systems
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-24T15:09:35.460807+00:00'
+  summary_zh: ''
