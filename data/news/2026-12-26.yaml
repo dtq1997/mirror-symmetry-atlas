@@ -1,0 +1,41 @@
+fetch_date: '2026-12-26'
+period_days: 7
+last_success_at: '2026-12-26T14:29:15.411979+00:00'
+total_fetched: 935
+relevant_count: 0
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612191429 TO 202612261429]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-19T14:29:15.411979+00:00'
+  window_end: '2026-12-26T14:29:15.411979+00:00'
+  total_fetched: 935
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612191429+TO+202612261429%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 6f85aedf3b57c897747a861897c10a2ff7db8329c82a2b0ffad4eb628eebb068
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612191429+TO+202612261429%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f7de738c3fa383ebe8b054874162507c3e51048068316fc071bbcfd9b78ce083
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612191429+TO+202612261429%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: eeaa5911e15aa1af1c84970e5550aa7e55988f2873dc503801b88fab78015d69
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612191429+TO+202612261429%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: ce28752cf38430deb4c5bfb603ece5842055dad8575cef1b2b5693f4c4bbfccc
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612191429+TO+202612261429%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: d9a7ca9faf8d56ee1204a6e877af2a72b4df780f8eb89cba5f60e81f4c6f4b67
+    start: 800
+    count: 135
+entries: []
