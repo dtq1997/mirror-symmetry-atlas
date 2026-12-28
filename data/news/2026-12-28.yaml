@@ -1,0 +1,37 @@
+fetch_date: '2026-12-28'
+period_days: 7
+last_success_at: '2026-12-28T18:14:35.517036+00:00'
+total_fetched: 652
+relevant_count: 0
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612211814 TO 202612281814]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-21T18:14:35.517036+00:00'
+  window_end: '2026-12-28T18:14:35.517036+00:00'
+  total_fetched: 652
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612211814+TO+202612281814%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 8957c5e65d1f548565b259c18c771244c7a33522282efff5a7225db82d8f58d8
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612211814+TO+202612281814%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 23a1f70166caaa5f948b3a823d04edab1f78b0c57b1f8530e8e326cb4a3d01f4
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612211814+TO+202612281814%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 90b3ac57266e13fd9ea968b268495346083b6cf019be8543c8d1ab833aa4c73d
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612211814+TO+202612281814%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 9bfb2ba42f6239e6d6f6f7796ef71a0e70df266fa2e2844598e1b0edd123f1ba
+    start: 600
+    count: 52
+entries: []
