@@ -1,0 +1,379 @@
+fetch_date: '2026-12-30'
+period_days: 7
+last_success_at: '2026-12-30T15:37:04.531086+00:00'
+total_fetched: 850
+relevant_count: 17
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612231537 TO 202612301537]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-23T15:37:04.531086+00:00'
+  window_end: '2026-12-30T15:37:04.531086+00:00'
+  total_fetched: 850
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612231537+TO+202612301537%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: c4066c9604fbbb87c8a3087a090efe59b6a87bc6a7660a70f3eb637f8b9c975d
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612231537+TO+202612301537%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: ad80cc09128ecaa5b4d265c9490116ad834e2577b361dea06cd1ee76c02e4b44
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612231537+TO+202612301537%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 3b7e14be35666ac9b009e7cb945de97bebe58ead3062292b874ab2658348b34d
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612231537+TO+202612301537%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 8425c6beecab44bd81137a631c952e6364d78fca4e32dff3204e38fb24f8abb4
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612231537+TO+202612301537%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: a831df14adbb33b2603280a9d610569bd65c37d10e197d664be2a886806fd6e3
+    start: 800
+    count: 50
+entries:
+- id: '2612.47171'
+  title: Elliptic cohomology at the M2-M5 intersection
+  authors_raw:
+  - Hisham Sati
+  date: '2026-12-29'
+  published: '2026-12-29T18:53:54Z'
+  updated: '2026-12-29T18:53:54Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.47171
+  source_version: 2612.47171v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - elliptic-cohomology
+  - k-theory
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46905'
+  title: On Twisted Constants of the Form-Type Calabi-Yau Equation I
+  authors_raw:
+  - Wang Hongjie
+  date: '2026-12-29'
+  published: '2026-12-29T16:35:30Z'
+  updated: '2026-12-29T16:35:30Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.46905
+  source_version: 2612.46905v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46900'
+  title: On Twisted Constants of the Form-Type Calabi-Yau Equation II
+  authors_raw:
+  - Wang Hongjie
+  date: '2026-12-29'
+  published: '2026-12-29T16:33:43Z'
+  updated: '2026-12-29T16:33:43Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.46900
+  source_version: 2612.46900v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46892'
+  title: Linear bounds for generalized theta functions
+  authors_raw:
+  - Xucheng Zhang
+  date: '2026-12-29'
+  published: '2026-12-29T16:24:58Z'
+  updated: '2026-12-29T16:24:58Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.46892
+  source_version: 2612.46892v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46723'
+  title: Equivariant Slodowy slices, parabolic base affine spaces, and hyperkähler
+    structures
+  authors_raw:
+  - Peter Crooks
+  - Yiannis Loizides
+  - Maxence Mayrand
+  date: '2026-12-29'
+  published: '2026-12-29T14:45:34Z'
+  updated: '2026-12-29T14:45:34Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.46723
+  source_version: 2612.46723v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - symplectic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46504'
+  title: Tangent Bundles of Spaces of Submanifolds
+  authors_raw:
+  - Christian Blohmann
+  - Masaki Taho
+  date: '2026-12-29'
+  published: '2026-12-29T12:31:13Z'
+  updated: '2026-12-29T12:31:13Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.46504
+  source_version: 2612.46504v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46465'
+  title: A Numerical Framework for Computing Physical Yukawa Couplings in Heterotic
+    Calabi-Yau Compactifications
+  authors_raw:
+  - Andrei Constantin
+  - Kit Fraser-Taliente
+  - Thomas R. Harvey
+  - Andre Lukas
+  - Burt Ovrut
+  date: '2026-12-29'
+  published: '2026-12-29T12:04:13Z'
+  updated: '2026-12-29T12:04:13Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.46465
+  source_version: 2612.46465v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46363'
+  title: Orbifold Kähler-Ricci Shrinker Surfaces with Isolated Singularities
+  authors_raw:
+  - Zhenjian Wang
+  date: '2026-12-29'
+  published: '2026-12-29T10:40:08Z'
+  updated: '2026-12-29T10:40:08Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.46363
+  source_version: 2612.46363v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - intersection-numbers
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46324'
+  title: BV-algebras on stable graphs and the gluing identities of cohomological field
+    theories
+  authors_raw:
+  - Wu-yen Chuang
+  - Yi-Jing Tseng
+  date: '2026-12-29'
+  published: '2026-12-29T10:04:45Z'
+  updated: '2026-12-29T10:04:45Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.46324
+  source_version: 2612.46324v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - gromov-witten-theory
+  - moduli-spaces
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46312'
+  title: Bridgeland stability conditions and derived base change
+  authors_raw:
+  - Riku Fushimi
+  date: '2026-12-29'
+  published: '2026-12-29T09:55:26Z'
+  updated: '2026-12-29T09:55:26Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.46312
+  source_version: 2612.46312v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-categories
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.46245'
+  title: Stable perverse coherent sheaves on the blow-up, quantum toroidal gl_{1|1}
+    algebra and O(-mC)-twist
+  authors_raw:
+  - Hiroaki Kanno
+  - Ryo Ohkawa
+  - Jun'ichi Shiraishi
+  date: '2026-12-29'
+  published: '2026-12-29T09:04:44Z'
+  updated: '2026-12-29T09:04:44Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.46245
+  source_version: 2612.46245v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - k-theory
+  - moduli-spaces
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45979'
+  title: Topological Recursion, Crepant Transformation Conjecture, and Holomorphic
+    Anomaly Equations
+  authors_raw:
+  - Bohan Fang
+  - Chiu-Chu Melissa Liu
+  - Song Yu
+  - Zhengyu Zong
+  date: '2026-12-29'
+  published: '2026-12-29T05:48:21Z'
+  updated: '2026-12-29T05:48:21Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.45979
+  source_version: 2612.45979v1
+  matched_people: []
+  candidate_people:
+  - fang-bohan
+  - liu-melissa
+  - zong-zhengyu
+  matched_concepts:
+  - calabi-yau
+  - crepant-transformation
+  - gromov-witten-theory
+  - mirror-symmetry
+  - topological-recursion
+  relevance_score: 25
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45849'
+  title: Tannakian category for holomorphic Lie algebroid connections
+  authors_raw:
+  - Indranil Biswas
+  - A. J. Parameswaran
+  - Anoop Singh
+  date: '2026-12-29'
+  published: '2026-12-29T03:22:19Z'
+  updated: '2026-12-29T03:22:19Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.45849
+  source_version: 2612.45849v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - lie-algebroid
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45814'
+  title: Isodiametric Inequalities via Coupled Geodesic Random Walks
+  authors_raw:
+  - Mijia Lai
+  - Guangzhi Sun
+  date: '2026-12-29'
+  published: '2026-12-29T02:47:06Z'
+  updated: '2026-12-29T02:47:06Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.45814
+  source_version: 2612.45814v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - hodge-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45757'
+  title: Cohomological Hall algebra of affine four-space
+  authors_raw:
+  - Yalong Cao
+  date: '2026-12-29'
+  published: '2026-12-29T01:48:49Z'
+  updated: '2026-12-29T01:48:49Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.45757
+  source_version: 2612.45757v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45683'
+  title: Webs and tilting modules
+  authors_raw:
+  - Daniel Tubbenhauer
+  date: '2026-12-28'
+  published: '2026-12-28T23:54:43Z'
+  updated: '2026-12-28T23:54:43Z'
+  category: math.RT
+  source_url: https://arxiv.org/abs/2612.45683
+  source_version: 2612.45683v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
+- id: '2612.45472'
+  title: Integrable hierarchies of BKP type, conformal maps and inverse problem of
+    potential theory
+  authors_raw:
+  - A. Zabrodin
+  date: '2026-12-28'
+  published: '2026-12-28T19:25:45Z'
+  updated: '2026-12-28T19:25:45Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2612.45472
+  source_version: 2612.45472v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - integrable-hierarchies
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-30T15:37:04.531086+00:00'
+  summary_zh: ''
