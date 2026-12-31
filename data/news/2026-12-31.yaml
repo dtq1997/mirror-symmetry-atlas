@@ -1,0 +1,405 @@
+fetch_date: '2026-12-31'
+period_days: 7
+last_success_at: '2026-12-31T15:49:06.611367+00:00'
+total_fetched: 888
+relevant_count: 19
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612241549 TO 202612311549]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-24T15:49:06.611367+00:00'
+  window_end: '2026-12-31T15:49:06.611367+00:00'
+  total_fetched: 888
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612241549+TO+202612311549%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 3998de8da907531defc1d9282c5b9a4d06dad4ac2a8936a503b1e93a5bac60f7
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612241549+TO+202612311549%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 8aa52168dff2f6adf62812c28775618c8661d853d5b2dc9e8beb0a9348121161
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612241549+TO+202612311549%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: bfe88ef18257c2de5b7183d0bc2ae2b7f7d02711311d2698ea0ba577c875bfd1
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612241549+TO+202612311549%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 6a6cefa5a8eb74da54c7368b07a28eba91703e2659faf65e8e60fc4fcf9b8bed
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612241549+TO+202612311549%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: b53fc3ee54d7e5cdc615c0922cd5684de44bad67f576dd1c84e0c125dc9fba9f
+    start: 800
+    count: 88
+entries:
+- id: '2612.49040'
+  title: Enhanced and Asymptotic Symmetries from Higher Gauging and Condensation Defects
+  authors_raw:
+  - Fabio Apruzzi
+  - Danilo Bonaccorso
+  - Nicola Dondi
+  date: '2026-12-30'
+  published: '2026-12-30T18:24:20Z'
+  updated: '2026-12-30T18:24:20Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.49040
+  source_version: 2612.49040v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - topological-field-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48953'
+  title: Elliptic Bethe vacua and S-duality
+  authors_raw:
+  - Peng Cheng
+  - Cyril Closset
+  - Raquel Izquierdo Garcia
+  - Adam Keyes
+  date: '2026-12-30'
+  published: '2026-12-30T17:42:16Z'
+  updated: '2026-12-30T17:42:16Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.48953
+  source_version: 2612.48953v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48912'
+  title: 'Harish-Chandra theorem for two-parameter quantum groups: II. Centers in
+    all ranks and a non-isomorphism theorem'
+  authors_raw:
+  - Hengyi Wang
+  - Naihong Hu
+  date: '2026-12-30'
+  published: '2026-12-30T17:23:55Z'
+  updated: '2026-12-30T17:23:55Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.48912
+  source_version: 2612.48912v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48533'
+  title: 'Milnor fibres of Siegel flows: complex vanishing spines and LVM compactifications'
+  authors_raw:
+  - José Seade
+  date: '2026-12-30'
+  published: '2026-12-30T14:29:40Z'
+  updated: '2026-12-30T14:29:40Z'
+  category: math.CV
+  source_url: https://arxiv.org/abs/2612.48533
+  source_version: 2612.48533v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - singularity-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48370'
+  title: Grothendieck duality over commutative DG-algebras
+  authors_raw:
+  - Leovigildo Alonso
+  - Ana Jeremías
+  - Eduardo Loureiro
+  date: '2026-12-30'
+  published: '2026-12-30T12:38:19Z'
+  updated: '2026-12-30T12:38:19Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.48370
+  source_version: 2612.48370v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-categories
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48251'
+  title: Residue Conformal Pairs for General Collar Metrics
+  authors_raw:
+  - Yong Wang
+  date: '2026-12-30'
+  published: '2026-12-30T11:18:44Z'
+  updated: '2026-12-30T11:18:44Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.48251
+  source_version: 2612.48251v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mathematical-physics
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48179'
+  title: Mixed differential calculus and Monge-Ampere equations on tropical varieties
+  authors_raw:
+  - Omid Amini
+  - Matthieu Piquerez
+  - Lyuhui Wu
+  date: '2026-12-30'
+  published: '2026-12-30T10:28:00Z'
+  updated: '2026-12-30T10:28:00Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.48179
+  source_version: 2612.48179v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48113'
+  title: Wall pressure and confinement transitions in Riesz gases
+  authors_raw:
+  - Yu Li
+  - Qihang Wang
+  date: '2026-12-30'
+  published: '2026-12-30T09:46:58Z'
+  updated: '2026-12-30T09:46:58Z'
+  category: math.OC
+  source_url: https://arxiv.org/abs/2612.48113
+  source_version: 2612.48113v1
+  matched_people: []
+  candidate_people:
+  - li-yu
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.48109'
+  title: Differential geometry of curves passing through corank-one singular points
+  authors_raw:
+  - Hiroyuki Hayashi
+  date: '2026-12-30'
+  published: '2026-12-30T09:45:26Z'
+  updated: '2026-12-30T09:45:26Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.48109
+  source_version: 2612.48109v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - differential-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47862'
+  title: Geometric Root System and Vanishing Cycles of the $\tilde{E}_7$ Singularity
+    $x^4+y^4$
+  authors_raw:
+  - Cheol-Hyun Cho
+  - Beom-Seok Kim
+  date: '2026-12-30'
+  published: '2026-12-30T06:34:30Z'
+  updated: '2026-12-30T06:34:30Z'
+  category: math.RT
+  source_url: https://arxiv.org/abs/2612.47862
+  source_version: 2612.47862v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-category
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47795'
+  title: Rank Bounds for Minimum-Weight Parity Checks of One-Point Hermitian Codes
+  authors_raw:
+  - Rahim Rahmati-Asghar
+  date: '2026-12-30'
+  published: '2026-12-30T05:31:13Z'
+  updated: '2026-12-30T05:31:13Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.47795
+  source_version: 2612.47795v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47786'
+  title: Kazhdan-Lusztig polynomials with a negative coefficient in quantum groups
+  authors_raw:
+  - Il-Seung Jang
+  date: '2026-12-30'
+  published: '2026-12-30T05:22:01Z'
+  updated: '2026-12-30T05:22:01Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.47786
+  source_version: 2612.47786v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47682'
+  title: Moduli spaces of $G$-constellations and birational geometry of quotient surfaces
+  authors_raw:
+  - Shu Nimura
+  date: '2026-12-30'
+  published: '2026-12-30T03:44:28Z'
+  updated: '2026-12-30T03:44:28Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.47682
+  source_version: 2612.47682v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47613'
+  title: The Coupled Hermitian-Einstein system on products of Sasakian manifolds
+  authors_raw:
+  - Henrique N. Sá Earp
+  - Bernardo S. Vieira
+  date: '2026-12-30'
+  published: '2026-12-30T02:43:30Z'
+  updated: '2026-12-30T02:43:30Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.47613
+  source_version: 2612.47613v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - flat-connection
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47417'
+  title: Hirota equations and reduced multi-component KP integrability of total descendant
+    potential
+  authors_raw:
+  - Guido Carlet
+  - Johan van de Leur
+  - Sergey Shadrin
+  date: '2026-12-29'
+  published: '2026-12-29T22:19:09Z'
+  updated: '2026-12-29T22:19:09Z'
+  category: nlin.SI
+  source_url: https://arxiv.org/abs/2612.47417
+  source_version: 2612.47417v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - frobenius-manifolds
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47367'
+  title: Multipermutohedral Chow Rings
+  authors_raw:
+  - Anastasia Nathanson
+  date: '2026-12-29'
+  published: '2026-12-29T21:06:03Z'
+  updated: '2026-12-29T21:06:03Z'
+  category: math.CO
+  source_url: https://arxiv.org/abs/2612.47367
+  source_version: 2612.47367v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47300'
+  title: Magnetic Vortex Lines and Their Fractional Endpoints
+  authors_raw:
+  - Sven Harder
+  - Adar Sharon
+  date: '2026-12-29'
+  published: '2026-12-29T19:59:35Z'
+  updated: '2026-12-29T19:59:35Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.47300
+  source_version: 2612.47300v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - mirror-symmetry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47294'
+  title: Finiteness of good moduli spaces of graded points
+  authors_raw:
+  - Andrés Ibáñez Núñez
+  date: '2026-12-29'
+  published: '2026-12-29T19:53:02Z'
+  updated: '2026-12-29T19:53:02Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.47294
+  source_version: 2612.47294v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
+- id: '2612.47248'
+  title: $\del\dbar$-resolutions of finite quotients of balanced non-Kähler Calabi-Yau
+    manifolds
+  authors_raw:
+  - Nunzia Cesarino
+  - Tommaso Sferruzza
+  - Adriano Tomassini
+  date: '2026-12-29'
+  published: '2026-12-29T19:10:05Z'
+  updated: '2026-12-29T19:10:05Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.47248
+  source_version: 2612.47248v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2026-12-31T15:49:06.611367+00:00'
+  summary_zh: ''
