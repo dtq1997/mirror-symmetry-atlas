@@ -1,0 +1,643 @@
+fetch_date: '2027-01-01'
+period_days: 7
+last_success_at: '2027-01-01T16:09:07.372674+00:00'
+total_fetched: 1045
+relevant_count: 30
+fetch_evidence:
+  query: (cat:math-ph OR cat:math.AG OR cat:math.QA OR cat:hep-th OR cat:math.DG OR
+    cat:math.SG OR cat:nlin.SI) AND submittedDate:[202612251609 TO 202701011609]
+  categories:
+  - math-ph
+  - math.AG
+  - math.QA
+  - hep-th
+  - math.DG
+  - math.SG
+  - nlin.SI
+  window_start: '2026-12-25T16:09:07.372674+00:00'
+  window_end: '2027-01-01T16:09:07.372674+00:00'
+  total_fetched: 1045
+  pages:
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 2ccee107dfec8be0a1ebfd72d50cd94fe008758ec7ac749066b74e46e6ec6702
+    start: 0
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=200&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 2785543e2bdbf7daaf6afe2754edc0a7e905712480879d5cf81ed1646c1a0422
+    start: 200
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=400&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f78ef0e18e7296cd2421962a977f7dfe40400e532deb7feddc646332c74528ba
+    start: 400
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=600&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 6031444c23d83469c73b49980dd00c73ec743cdca1a62bd6e26e8d164b66fc52
+    start: 600
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=800&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: f534c14503534081c03a2035159055a5840c5d0a4bf101599c7e7addf06d1dfa
+    start: 800
+    count: 200
+  - url: https://export.arxiv.org/api/query?search_query=%28cat%3Amath-ph+OR+cat%3Amath.AG+OR+cat%3Amath.QA+OR+cat%3Ahep-th+OR+cat%3Amath.DG+OR+cat%3Amath.SG+OR+cat%3Anlin.SI%29+AND+submittedDate%3A%5B202612251609+TO+202701011609%5D&start=1000&max_results=200&sortBy=submittedDate&sortOrder=descending
+    sha256: 5bfcc73425a48c3decdff64d04fcd61d960563667db9559fc1855971d5aba0ae
+    start: 1000
+    count: 45
+entries:
+- id: '2612.51090'
+  title: GP-Crystallization of ${U}_{q,\mathbbm{1}}(n)$, ${U}_{q,Θ}(3)$
+  authors_raw:
+  - Manabendra Giri
+  date: '2026-12-31'
+  published: '2026-12-31T18:30:58Z'
+  updated: '2026-12-31T18:30:58Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.51090
+  source_version: 2612.51090v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - quantum-groups
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.51089'
+  title: Closed-string reconstruction of SYZ mirrors
+  authors_raw:
+  - Yoel Groman
+  date: '2026-12-31'
+  published: '2026-12-31T18:30:40Z'
+  updated: '2026-12-31T18:30:40Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.51089
+  source_version: 2612.51089v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - homological-mirror-symmetry
+  - mirror-symmetry
+  relevance_score: 9
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.51052'
+  title: Cauchy completeness and dualizability in higher category theory
+  authors_raw:
+  - David Reutter
+  - Markus Zetto
+  date: '2026-12-31'
+  published: '2026-12-31T18:14:30Z'
+  updated: '2026-12-31T18:14:30Z'
+  category: math.AT
+  source_url: https://arxiv.org/abs/2612.51052
+  source_version: 2612.51052v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - topological-field-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50944'
+  title: Complete embedded minimal surfaces in solid tori
+  authors_raw:
+  - Huixin Tan
+  - Lixin Xiao
+  - Wenjiao Yan
+  date: '2026-12-31'
+  published: '2026-12-31T17:21:59Z'
+  updated: '2026-12-31T17:21:59Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.50944
+  source_version: 2612.50944v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50916'
+  title: Report on the first Jane Street Math+AI Workshop
+  authors_raw:
+  - Jonathan Buchanan
+  - Sanath K. Devalapurkar
+  - Philip Engel
+  - Jeremy Hahn
+  - James Hotchkiss
+  - Kimoi Kemboi
+  - David Jongwon Lee
+  - Catherine Li
+  - Lisa Marquand
+  - Samuel Muñoz-Echániz
+  - Alexander Perry
+  - Stefan Schreieder
+  - Abigail Thomas
+  - Allen Yuan
+  - Yuanning Zhang
+  date: '2026-12-31'
+  published: '2026-12-31T17:08:23Z'
+  updated: '2026-12-31T17:08:23Z'
+  category: math.AT
+  source_url: https://arxiv.org/abs/2612.50916
+  source_version: 2612.50916v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  - algebraic-topology
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50888'
+  title: Hyperbolicity of moduli spaces of $K$-trivial varieties in positive characteristic
+  authors_raw:
+  - Jefferson Baudin
+  - Zsolt Patakfalvi
+  - Yang Zhang
+  date: '2026-12-31'
+  published: '2026-12-31T16:55:06Z'
+  updated: '2026-12-31T16:55:06Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50888
+  source_version: 2612.50888v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50883'
+  title: Relative mirror symmetry for varieties with nef anticanonical class and instanton
+    corrections
+  authors_raw:
+  - Fenglong You
+  date: '2026-12-31'
+  published: '2026-12-31T16:53:23Z'
+  updated: '2026-12-31T16:53:23Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50883
+  source_version: 2612.50883v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  - mirror-symmetry
+  relevance_score: 6
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50762'
+  title: The moving point and the Virasoro equations for the Kiem--Li theory
+  authors_raw:
+  - Hsian-Hua Tseng
+  date: '2026-12-31'
+  published: '2026-12-31T15:57:35Z'
+  updated: '2026-12-31T15:57:35Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50762
+  source_version: 2612.50762v1
+  matched_people: []
+  candidate_people:
+  - tseng-hsian-hua
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50753'
+  title: From $tt^*$ bundles to Frobenius manifolds via holomorphic limits
+  authors_raw:
+  - Huijun Fan
+  - Jieran Wang
+  date: '2026-12-31'
+  published: '2026-12-31T15:53:14Z'
+  updated: '2026-12-31T15:53:14Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50753
+  source_version: 2612.50753v1
+  matched_people: []
+  candidate_people:
+  - fan-huijun
+  matched_concepts:
+  - frobenius-manifolds
+  - landau-ginzburg
+  relevance_score: 16
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50706'
+  title: Strong Universality of the Andersen-Kashaev TQFT
+  authors_raw:
+  - J\orgen Ellegaard Andersen
+  - Konstantin Wernli
+  date: '2026-12-31'
+  published: '2026-12-31T15:31:26Z'
+  updated: '2026-12-31T15:31:26Z'
+  category: quant-ph
+  source_url: https://arxiv.org/abs/2612.50706
+  source_version: 2612.50706v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - tqft
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50690'
+  title: The CYT condition on $C$-spaces
+  authors_raw:
+  - Facundo Montedoro
+  - Agustina Ruiz Linares
+  date: '2026-12-31'
+  published: '2026-12-31T15:23:39Z'
+  updated: '2026-12-31T15:23:39Z'
+  category: math.DG
+  source_url: https://arxiv.org/abs/2612.50690
+  source_version: 2612.50690v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50676'
+  title: Rationality of Quiver Moduli spaces, their Galois descents and Hurwitz spaces
+  authors_raw:
+  - Jaya NN Iyer
+  date: '2026-12-31'
+  published: '2026-12-31T15:16:37Z'
+  updated: '2026-12-31T15:16:37Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50676
+  source_version: 2612.50676v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50634'
+  title: M-Theory Charge and Obstructions to tmf Lifting
+  authors_raw:
+  - Hisham Sati
+  date: '2026-12-31'
+  published: '2026-12-31T14:58:30Z'
+  updated: '2026-12-31T14:58:30Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.50634
+  source_version: 2612.50634v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - k-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50606'
+  title: Tamari lattices as Fukaya categories
+  authors_raw:
+  - Yin Li
+  date: '2026-12-31'
+  published: '2026-12-31T14:40:10Z'
+  updated: '2026-12-31T14:40:10Z'
+  category: math.SG
+  source_url: https://arxiv.org/abs/2612.50606
+  source_version: 2612.50606v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-categories
+  - derived-category
+  - fukaya-category
+  relevance_score: 9
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50584'
+  title: Categories of matrix factorizations for (-1)-shifted potentials
+  authors_raw:
+  - Artan Sheshmani
+  - Angel Toledo
+  - Shing-Tung Yau
+  date: '2026-12-31'
+  published: '2026-12-31T14:29:25Z'
+  updated: '2026-12-31T14:29:25Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50584
+  source_version: 2612.50584v1
+  matched_people: []
+  candidate_people:
+  - yau-shingtung
+  matched_concepts:
+  - landau-ginzburg
+  relevance_score: 13
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50576'
+  title: Theta and Triangular Bases for Reciprocal Generalized Quantum Cluster Algebras
+  authors_raw:
+  - Huihui Ye
+  date: '2026-12-31'
+  published: '2026-12-31T14:24:24Z'
+  updated: '2026-12-31T14:24:24Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.50576
+  source_version: 2612.50576v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - cluster-algebra
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50491'
+  title: Nonperturbative topological recursion, all flux topological vertex, and ADKMV
+    conjecture for toric Calabi-Yau 3-orbifolds
+  authors_raw:
+  - Jinghao Yu
+  - Zhengyu Zong
+  date: '2026-12-31'
+  published: '2026-12-31T13:40:17Z'
+  updated: '2026-12-31T13:40:17Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50491
+  source_version: 2612.50491v1
+  matched_people: []
+  candidate_people:
+  - zong-zhengyu
+  matched_concepts:
+  - calabi-yau
+  - crepant-transformation
+  - topological-recursion
+  relevance_score: 19
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50421'
+  title: Bounds on the index of log Calabi--Yau surfaces
+  authors_raw:
+  - Fabio Bernasconi
+  - Jakub Witaszek
+  - Zheng Xu
+  date: '2026-12-31'
+  published: '2026-12-31T12:58:34Z'
+  updated: '2026-12-31T12:58:34Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50421
+  source_version: 2612.50421v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50352'
+  title: K-stability of crepant resolutions of Fano varieties
+  authors_raw:
+  - Elena Denisova
+  - Ruadhaí Dervan
+  date: '2026-12-31'
+  published: '2026-12-31T12:16:58Z'
+  updated: '2026-12-31T12:16:58Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50352
+  source_version: 2612.50352v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50199'
+  title: Bogomolov--Tian--Todorov theorems via crystalline periods of differential
+    forms
+  authors_raw:
+  - Haitao Zou
+  date: '2026-12-31'
+  published: '2026-12-31T10:26:57Z'
+  updated: '2026-12-31T10:26:57Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.50199
+  source_version: 2612.50199v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - calabi-yau
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.50190'
+  title: Resonant $\boldsymbol{\mathfrak{sl}_2}$ KZ homology
+  authors_raw:
+  - Xinxing Tang
+  date: '2026-12-31'
+  published: '2026-12-31T10:22:13Z'
+  updated: '2026-12-31T10:22:13Z'
+  category: math-ph
+  source_url: https://arxiv.org/abs/2612.50190
+  source_version: 2612.50190v1
+  matched_people: []
+  candidate_people:
+  - tang-xinxing
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49834'
+  title: The Euclidean distance degree of lightning self-attention
+  authors_raw:
+  - Scott Mullane
+  date: '2026-12-31'
+  published: '2026-12-31T05:40:34Z'
+  updated: '2026-12-31T05:40:34Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.49834
+  source_version: 2612.49834v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - algebraic-geometry
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49700'
+  title: Induced structures of differential Hopf algebras
+  authors_raw:
+  - Chengming Bai
+  - Li Guo
+  - Hongyu Xiang
+  - Bin Zhang
+  date: '2026-12-31'
+  published: '2026-12-31T03:41:16Z'
+  updated: '2026-12-31T03:41:16Z'
+  category: math.QA
+  source_url: https://arxiv.org/abs/2612.49700
+  source_version: 2612.49700v1
+  matched_people: []
+  candidate_people:
+  - zhang-bin
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49694'
+  title: orbifold Landau-Ginzburg mirror symmetry for $x^p+y^q$
+  authors_raw:
+  - Weiqiang He
+  - Si Li
+  date: '2026-12-31'
+  published: '2026-12-31T03:37:36Z'
+  updated: '2026-12-31T03:37:36Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.49694
+  source_version: 2612.49694v1
+  matched_people: []
+  candidate_people:
+  - he-weiqiang
+  - si-li
+  matched_concepts:
+  - fjrw-theory
+  - landau-ginzburg
+  - mirror-symmetry
+  relevance_score: 19
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49442'
+  title: K-stability of moduli spaces of rank-two bundles over curves
+  authors_raw:
+  - Ivan Cheltsov
+  - Julius Ross
+  date: '2026-12-30'
+  published: '2026-12-30T22:48:08Z'
+  updated: '2026-12-30T22:48:08Z'
+  category: math.AG
+  source_url: https://arxiv.org/abs/2612.49442
+  source_version: 2612.49442v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - moduli-spaces
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49424'
+  title: Higher principal connections as homotopy coherent lifts
+  authors_raw:
+  - Jiří Nárožný
+  date: '2026-12-30'
+  published: '2026-12-30T22:27:54Z'
+  updated: '2026-12-30T22:27:54Z'
+  category: math.CT
+  source_url: https://arxiv.org/abs/2612.49424
+  source_version: 2612.49424v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - flat-connection
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49414'
+  title: Surface exponent, Cayley's hyperdeterminant and strings
+  authors_raw:
+  - Ilmar Gahramanov
+  date: '2026-12-30'
+  published: '2026-12-30T22:17:22Z'
+  updated: '2026-12-30T22:17:22Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.49414
+  source_version: 2612.49414v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - topological-field-theory
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49392'
+  title: The (Kaluza-Klein, super) form-factor / periodic Wilson-loop duality
+  authors_raw:
+  - Yichao Tang
+  date: '2026-12-30'
+  published: '2026-12-30T21:54:56Z'
+  updated: '2026-12-30T21:54:56Z'
+  category: hep-th
+  source_url: https://arxiv.org/abs/2612.49392
+  source_version: 2612.49392v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - flat-connection
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.49297'
+  title: Double Affine Hecke Algebras from Lie Superalgebras
+  authors_raw:
+  - Semeon Arthamonov
+  - Anton Khoroshkin
+  - Ievgen Makedonskyi
+  - Daniil Sarafannikov
+  date: '2026-12-30'
+  published: '2026-12-30T20:07:07Z'
+  updated: '2026-12-30T20:07:07Z'
+  category: math.RT
+  source_url: https://arxiv.org/abs/2612.49297
+  source_version: 2612.49297v1
+  matched_people: []
+  candidate_people: []
+  matched_concepts:
+  - derived-category
+  relevance_score: 3
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
+- id: '2612.47678'
+  title: The moduli space for Drinfeld modules on the projective line with a degree-two
+    point removed
+  authors_raw:
+  - Chuangqiang Hu
+  - Ze-Dong Huang
+  - Lishan Yu
+  date: '2026-12-30'
+  published: '2026-12-30T03:37:48Z'
+  updated: '2026-12-31T06:36:32Z'
+  category: math.NT
+  source_url: https://arxiv.org/abs/2612.47678
+  source_version: 2612.47678v2
+  matched_people: []
+  candidate_people:
+  - hu-chuangqiang
+  matched_concepts: []
+  relevance_score: 10
+  review_status: metadata-only
+  retrieved_at: '2027-01-01T16:09:07.372674+00:00'
+  summary_zh: ''
